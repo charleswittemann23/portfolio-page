@@ -53,14 +53,14 @@ const home: Home = {
     display: true,
     title: (
       <Row gap="12" vertical="center">
-        <strong className="ml-4">EZ Grader RAG </strong>{" "}
+        <strong className="ml-4">Course Enrollment Auction Design </strong>{" "}
         <Line background="brand-alpha-strong" vert height="20" />
         <Text marginRight="4" onBackground="brand-medium">
           Featured work
         </Text>
       </Row>
     ),
-    href: "/work/rag_anthro_hack_grade",
+    href: "/work/auction_design_course",
   },
   subline: (
     <>
@@ -106,8 +106,18 @@ const about: About = {
       {
         company: "Goldman Sachs",
         link: "https://www.goldmansachs.com/",
+        timeframe: "Incoming Full Time Analyst",
+        role: "Quantitative Strategist Analyst",
+        achievements: [
+          "Returning to Core Quant Strats team within GSAM."
+        ],
+      },
+
+      {
+        company: "Goldman Sachs",
+        link: "https://www.goldmansachs.com/",
         timeframe: "Summer 2026",
-        role: "Incoming Engineering Summer Analyst -  Quantitative Strategist, SLC, USA",
+        role: "Engineering Summer Analyst -  Quantitative Strategist, SLC, USA",
         achievements: [
           "Worked on fixed income global risk model, redesigning parts of the factor attribution model used for $1 trillion in assets.",
           "Wrote in proprietary quantitative scripting language, and developed custom attribution capabilities.",
