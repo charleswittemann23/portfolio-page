@@ -92,8 +92,8 @@ const about: About = {
     description: (
       <>
         Hi, I'm Charlie Wittemann, a UVA student working towards degrees in Computer Science and Finance.
-        In Fall 2025, I worked for the Charlottesville startup Augvu as a Full Stack Developer. This summer, 
-        I'm working for Goldman Sachs as a Fixed Income Quantitative Strategist. 
+        This past summer, I worked for Goldman Sachs as a Fixed Income Quantitative Strategist. This school year, I've been working
+        on AI research with Professor Ryan Wright, and helping to make sure UVA sits at the cutting edge of AI in education.
         <br/><br/>My professional interests lie in machine learning, leveraging modeling and data analysis 
         to solve complex financial problems.
       </>
@@ -162,9 +162,9 @@ const about: About = {
       {
         name: "University of Virginia",
         description: <>BA in Computer Science. <br/>
-        B.S in Finance with a concentration in Quantitative Finance from the McIntire School of Commerce. <br/>Research and Teaching Assistant for Director of AI Research, Ryan Wright<br/> Teaching Assistant for CS 3240: Software Engineering
-        <br/><br/><strong>Coursework</strong>: Computer Systems and Organizations, Data Structures and Algorithms, Linear Algebra, Software Engineering, Corporate Finance, Quantitative Analysis, Strategy and Systems, Discrete Mathemtatics, Cybersecurity
-        <br/><br/>Dean's List for 5 semesters. President of InterVarsity Christian Fellowship, Club Roundnet Member
+        B.S in Finance with a concentration in Quantitative Finance from the McIntire School of Commerce. <br/>Research and Teaching Assistant for Director of AI Research, Ryan Wright.<br/> Teaching Assistant for CS 3240: Software Engineering.
+        <br/><br/><strong>Coursework</strong>: Computer Systems and Organizations II, Data Structures and Algorithms II, Linear Algebra, Software Engineering, Corporate Finance, Quantitative Analysis, Institutional Investment Management, Discrete Mathemtatics, Intermediate Investments
+        <br/><br/>Dean's List for 6 semesters. President of InterVarsity Christian Fellowship, Club Roundnet Member
         </>,
         
       },
@@ -267,8 +267,13 @@ const gallery: Gallery = {
     {
       src: "/images/gallery/vertical-1.jpeg",
       alt: "image",
-      orientation: "vertical",
+      orientation: "horizontal",
     },
+    {
+      src: "/images/gallery/shenandoah.JPG",
+      alt: "shenadoah national park",
+      orientation: "horizontal",
+    }
     
   ],
 };
